@@ -69,6 +69,7 @@ export default function Install() {
                 사용할 에디션을 고릅니다. 대부분의 개인 사용자는 <strong>Windows 11 Home</strong> 또는
                 <strong>Pro</strong>를 선택합니다.
               </p>
+              <div className="table-wrap">
               <table className="table">
                 <thead><tr><th>에디션</th><th>누구에게?</th></tr></thead>
                 <tbody>
@@ -77,6 +78,7 @@ export default function Install() {
                   <tr><td>Education / Enterprise</td><td>학교·회사 볼륨 라이선스</td></tr>
                 </tbody>
               </table>
+              </div>
               <Callout type="warn" title="내 라이선스에 맞는 에디션을 골라야 함">
                 기존에 Home 라이선스였는데 Pro로 설치하면 정품 인증이 안 됩니다.
                 잘 모르겠다면 기존에 쓰던 에디션 그대로 선택하세요.

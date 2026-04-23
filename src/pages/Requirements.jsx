@@ -33,6 +33,7 @@ export default function Requirements() {
             caption="최소 8GB 이상 USB 메모리 (16GB 추천)"
           />
 
+          <div className="table-wrap">
           <table className="table">
             <thead>
               <tr><th>항목</th><th>권장 사양</th><th>비고</th></tr>
@@ -60,6 +61,7 @@ export default function Requirements() {
               </tr>
             </tbody>
           </table>
+          </div>
 
           <Callout type="warn" title="USB 안의 기존 데이터는 전부 삭제됩니다">
             설치 USB로 만드는 순간 해당 USB 안의 파일은 전부 포맷됩니다.
@@ -128,6 +130,7 @@ export default function Requirements() {
             caption="윈도우 11은 TPM 2.0, Secure Boot, UEFI를 요구합니다."
           />
 
+          <div className="table-wrap">
           <table className="table">
             <thead>
               <tr><th>항목</th><th>최소 요구사항</th></tr>
@@ -142,6 +145,7 @@ export default function Requirements() {
               <tr><td>디스플레이</td><td>9인치 이상, HD(720p)</td></tr>
             </tbody>
           </table>
+          </div>
 
           <Callout type="info" title="내 PC가 윈도우 11을 지원할까?">
             Microsoft의 <strong>PC 상태 검사 앱(PC Health Check)</strong>을 설치하면

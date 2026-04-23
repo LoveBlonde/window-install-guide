@@ -45,6 +45,7 @@ export default function BiosSetup() {
             caption="전원 버튼을 누르자마자 바로 단축키를 연타하세요."
           />
 
+          <div className="table-wrap">
           <table className="table">
             <thead>
               <tr>
@@ -68,6 +69,7 @@ export default function BiosSetup() {
               <tr><td>Acer</td><td><kbd>F12</kbd></td><td><kbd>F2</kbd></td></tr>
             </tbody>
           </table>
+          </div>
 
           <Callout type="warn" title="부팅 메뉴가 안 뜬다면?">
             노트북은 <strong>Fn Lock</strong>이 걸려있거나 BIOS에서 <em>“F12 Boot Menu”</em> 옵션이

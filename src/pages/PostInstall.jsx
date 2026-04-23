@@ -1,4 +1,5 @@
 import Figure from '../components/Figure.jsx'
+import ScreenMock from '../components/ScreenMock.jsx'
 import Step from '../components/Step.jsx'
 import Callout from '../components/Callout.jsx'
 import PrevNext from '../components/PrevNext.jsx'
@@ -62,9 +63,10 @@ export default function PostInstall() {
                 한 번에 안 끝나기 때문에 재부팅하고 다시 “업데이트 확인”을 여러 번 반복하세요.
                 이게 끝나야 보안이 제대로 잡힙니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Windows+Update+%ED%99%94%EB%A9%B4"
-                alt="Windows Update 화면"
+              <ScreenMock
+                tone="windows"
+                label="Windows Update"
+                sub="설정 → Windows Update → 업데이트 확인"
               />
             </Step>
 
@@ -150,9 +152,10 @@ export default function PostInstall() {
                 <li><strong>작업 표시줄 정렬</strong> — 설정 → 개인 설정 → 작업 표시줄 → 정렬: 왼쪽</li>
                 <li><strong>전원 옵션</strong> — 데스크톱은 “고성능”, 노트북은 “균형” 추천</li>
               </ul>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=%EC%9C%88%EB%8F%84%EC%9A%B0+%EA%B0%9C%EC%9D%B8%ED%99%94+%EC%84%A4%EC%A0%95"
-                alt="윈도우 개인 설정 화면"
+              <ScreenMock
+                tone="windows"
+                label="개인 설정"
+                sub="다크 모드 · 작업 표시줄 정렬 · 시작 메뉴 정리"
               />
             </Step>
 

@@ -1,4 +1,5 @@
 import Figure from '../components/Figure.jsx'
+import ScreenMock from '../components/ScreenMock.jsx'
 import Step from '../components/Step.jsx'
 import Callout from '../components/Callout.jsx'
 import PrevNext from '../components/PrevNext.jsx'
@@ -30,9 +31,10 @@ export default function Install() {
                 <li>시간 및 통화 형식: <strong>한국어(대한민국)</strong></li>
                 <li>키보드 또는 입력 방법: <strong>Microsoft 입력기</strong></li>
               </ul>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=%EC%96%B8%EC%96%B4+%C2%B7+%EC%8B%9C%EA%B0%84+%EC%84%A0%ED%83%9D+%ED%99%94%EB%A9%B4"
-                alt="윈도우 설치 첫 화면"
+              <ScreenMock
+                tone="setup"
+                label="언어 · 시간 · 키보드 선택"
+                sub="Windows Setup 첫 화면 — 기본값 그대로 다음"
                 caption="보통 한국어가 기본 선택되어 있습니다."
               />
             </Step>
@@ -42,9 +44,10 @@ export default function Install() {
                 파란색 <strong>“지금 설치”</strong> 버튼을 누릅니다. 아래의 “컴퓨터 복구”는
                 기존 윈도우에 문제가 있을 때 쓰는 메뉴라 새로 설치할 때는 건드리지 않습니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=%EC%A7%80%EA%B8%88+%EC%84%A4%EC%B9%98+%EB%B2%84%ED%8A%BC"
-                alt="지금 설치 버튼"
+              <ScreenMock
+                tone="setup"
+                label="지금 설치 (Install now)"
+                sub="파란색 “지금 설치” 버튼 · 아래 “컴퓨터 복구”는 건너뛰기"
               />
             </Step>
 
@@ -97,9 +100,10 @@ export default function Install() {
                   파티션을 직접 정리하고 새로 설치합니다. <strong>USB 부팅 설치는 이것만 선택 가능합니다.</strong>
                 </li>
               </ul>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=%EC%84%A4%EC%B9%98+%EC%9C%A0%ED%98%95+%EC%84%A0%ED%83%9D"
-                alt="설치 유형 선택 화면"
+              <ScreenMock
+                tone="setup"
+                label="설치 유형 선택"
+                sub="① 업그레이드 · ② 사용자 지정(고급) ← 이걸 선택"
               />
             </Step>
 
@@ -123,9 +127,10 @@ export default function Install() {
                 <li>D/E 드라이브는 <strong>절대 건드리지 말 것!</strong></li>
               </ol>
 
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=%ED%8C%8C%ED%8B%B0%EC%85%98+%EC%84%A0%ED%83%9D+%ED%99%94%EB%A9%B4"
-                alt="파티션 선택 화면"
+              <ScreenMock
+                tone="setup"
+                label="파티션 선택 화면"
+                sub="디스크 0 / 디스크 1 · 드라이브 번호와 용량 확인"
                 caption="디스크 0, 디스크 1 등 번호를 꼭 확인하고 진행하세요."
               />
 
@@ -151,9 +156,10 @@ export default function Install() {
                 재부팅될 때 “Press any key to boot from USB...” 문구가 다시 뜨면 <strong>아무 키도 누르지 마세요.</strong>
                 그래야 내장 디스크로 부팅이 넘어갑니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Windows%EB%A5%BC+%EC%84%A4%EC%B9%98%ED%95%98%EB%8A%94+%EC%A4%91%EC%9E%85%EB%8B%88%EB%8B%A4"
-                alt="Windows 설치 진행 화면"
+              <ScreenMock
+                tone="setup"
+                label="Windows를 설치하는 중입니다"
+                sub="파일 복사 → 기능 설치 → 업데이트 설치 → 마무리"
               />
             </Step>
 
@@ -190,9 +196,10 @@ export default function Install() {
                 <li>PIN 만들기 (로그인 편의용, 기본 4자리 숫자)</li>
                 <li>개인정보 설정 — 위치, 광고 ID 등은 전부 <strong>“아니요”</strong>로 해도 무방합니다.</li>
               </ul>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Microsoft+%EA%B3%84%EC%A0%95+%EB%A1%9C%EA%B7%B8%EC%9D%B8"
-                alt="Microsoft 계정 로그인 화면"
+              <ScreenMock
+                tone="windows"
+                label="Microsoft 계정 로그인"
+                sub="이메일 → 비밀번호 → 2단계 인증 → PIN 만들기"
               />
             </Step>
 

@@ -1,4 +1,5 @@
 import Figure from '../components/Figure.jsx'
+import ScreenMock from '../components/ScreenMock.jsx'
 import Step from '../components/Step.jsx'
 import Callout from '../components/Callout.jsx'
 import PrevNext from '../components/PrevNext.jsx'
@@ -37,9 +38,10 @@ export default function CreateUsb() {
                 언어는 <strong>한국어</strong>를 선택하고, 64비트 다운로드를 누릅니다.
                 파일 크기는 약 <strong>5~6GB</strong> 정도라 인터넷 속도에 따라 시간이 걸릴 수 있어요.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Microsoft+%EA%B3%B5%EC%8B%9D+ISO+%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C+%ED%8E%98%EC%9D%B4%EC%A7%80"
-                alt="Microsoft 공식 ISO 다운로드 페이지"
+              <ScreenMock
+                tone="windows"
+                label="Microsoft 공식 ISO 다운로드 페이지"
+                sub="Windows 11 (multi-edition ISO) · 한국어 · 64비트"
                 caption="microsoft.com/ko-kr/software-download/windows11 → ISO 다운로드"
               />
               <Callout type="info">
@@ -56,9 +58,10 @@ export default function CreateUsb() {
                 다운받은 <code>rufus-x.xx.exe</code> 파일을 <strong>관리자 권한으로 실행</strong>합니다.
                 “업데이트 확인” 창이 뜨면 보통 아니요를 눌러도 됩니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Rufus+%EB%A9%94%EC%9D%B8+%ED%99%94%EB%A9%B4"
-                alt="Rufus 실행 초기 화면"
+              <ScreenMock
+                tone="rufus"
+                label="Rufus 메인 화면"
+                sub="장치 / 부팅 선택 / 파티션 방식 / 시작 버튼"
                 caption="Rufus는 가벼운 단일 실행 파일로 별도 설치가 필요 없습니다."
               />
             </Step>
@@ -79,9 +82,10 @@ export default function CreateUsb() {
                 <strong>“부팅 선택”</strong> 드롭다운은 <code>디스크 또는 ISO 이미지</code>로 두고,
                 오른쪽 <strong>“선택”</strong> 버튼을 눌러 방금 받은 <code>Win11_Korean_x64.iso</code> 파일을 지정합니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Rufus+ISO+%EC%84%A0%ED%83%9D"
-                alt="Rufus에서 ISO 선택 화면"
+              <ScreenMock
+                tone="rufus"
+                label="Rufus — ISO 파일 선택"
+                sub="부팅 선택 → 디스크 또는 ISO 이미지 → 선택 버튼"
                 caption="“선택” 버튼으로 다운받은 윈도우 ISO 파일을 지정합니다."
               />
             </Step>
@@ -109,9 +113,10 @@ export default function CreateUsb() {
                   온라인 계정 요구사항 우회 등을 선택할 수 있습니다.</li>
                 <li>“<strong>USB 드라이브의 모든 데이터가 삭제됩니다</strong>” 경고 — 확인을 누르면 포맷이 시작됩니다.</li>
               </ul>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Rufus+UX+%EC%98%B5%EC%85%98+%EC%B0%BD"
-                alt="Rufus의 Windows 사용자 환경 옵션 창"
+              <ScreenMock
+                tone="rufus"
+                label="Windows 사용자 환경(UX) 설정"
+                sub="TPM/Secure Boot 요구사항 제거 · 로컬 계정 허용"
                 caption="TPM/보안 부팅 체크 제거, 로컬 계정 허용 옵션 등을 고를 수 있습니다."
               />
               <Callout type="info" title="자주 쓰는 옵션">
@@ -125,9 +130,10 @@ export default function CreateUsb() {
                 진행 막대가 끝까지 차고 <strong>“준비”(READY)</strong> 초록 표시가 뜨면 성공입니다.
                 보통 USB 3.0 기준 <strong>7 ~ 15분</strong> 정도 걸립니다.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Rufus+%EC%A4%80%EB%B9%84%28READY%29+%EC%99%84%EB%A3%8C"
-                alt="Rufus 완료 화면"
+              <ScreenMock
+                tone="rufus"
+                label="Rufus — 준비(READY) 완료"
+                sub="초록 진행 막대가 끝까지 차고 READY 표시"
                 caption="초록 막대와 READY 표시가 나타나면 완성!"
               />
               <p>

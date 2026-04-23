@@ -1,4 +1,5 @@
 import Figure from '../components/Figure.jsx'
+import ScreenMock from '../components/ScreenMock.jsx'
 import Step from '../components/Step.jsx'
 import Callout from '../components/Callout.jsx'
 import PrevNext from '../components/PrevNext.jsx'
@@ -88,9 +89,10 @@ export default function BiosSetup() {
                 전원을 켜자마자 <strong>바로</strong> 위 표의 부팅 메뉴 단축키를 연타합니다.
                 윈도우 로고가 나타나면 이미 늦은 거니 다시 재부팅해서 타이밍을 잡으세요.
               </p>
-              <Figure
-                src="https://placehold.co/1280x720/0f1839/e7ecff?text=Boot+Menu+%EC%98%88%EC%8B%9C+%ED%99%94%EB%A9%B4"
-                alt="부팅 메뉴 화면 예시"
+              <ScreenMock
+                tone="bios"
+                label="Boot Menu (부팅 메뉴)"
+                sub="UEFI: USB 이름 · Windows Boot Manager · Internal SSD"
                 caption="부팅 메뉴에서 설치 USB 이름이 보이는지 확인하세요."
               />
             </Step>
@@ -119,9 +121,10 @@ export default function BiosSetup() {
 
           <h2 id="uefi">BIOS에서 꼭 확인할 설정 (윈도우 11)</h2>
 
-          <Figure
-            src="https://placehold.co/1280x720/0f1839/e7ecff?text=UEFI+BIOS+%EC%84%A4%EC%A0%95+%ED%99%94%EB%A9%B4"
-            alt="UEFI BIOS 설정 화면 예시"
+          <ScreenMock
+            tone="bios"
+            label="UEFI BIOS 설정 화면"
+            sub="Advanced → Boot · Secure Boot · TPM · Boot Priority"
             caption="대부분의 최신 메인보드는 마우스로 조작할 수 있는 UEFI 화면을 제공합니다."
           />
 

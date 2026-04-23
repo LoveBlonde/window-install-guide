@@ -296,6 +296,76 @@ figure.fig figcaption {
   text-align: center;
 }
 
+/* Screen mock — inline mock screenshot with readable Korean text */
+.screen-mock {
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4), inset 0 0 0 1px rgba(255,255,255,0.06);
+}
+.screen-mock-chrome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.78);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.screen-mock-chrome .dot {
+  width: 11px; height: 11px; border-radius: 50%;
+  display: inline-block;
+}
+.screen-mock-chrome .dot.r { background: #ff5f57; }
+.screen-mock-chrome .dot.y { background: #febc2e; }
+.screen-mock-chrome .dot.g { background: #28c840; }
+.screen-mock-chrome-title {
+  margin-left: 10px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: rgba(255,255,255,0.8);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.screen-mock-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(ellipse at center, rgba(255,255,255,0.1) 0%, transparent 70%);
+}
+.screen-mock-title {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  max-width: 90%;
+}
+.screen-mock-sub {
+  margin-top: 10px;
+  font-size: clamp(13px, 1.5vw, 16px);
+  color: rgba(255,255,255,0.82);
+  max-width: 85%;
+}
+.screen-mock-tag {
+  margin-top: 18px;
+  padding: 4px 10px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 999px;
+  color: rgba(255,255,255,0.85);
+  text-transform: uppercase;
+}
+
 /* Callouts */
 .callout {
   border-radius: 12px;
@@ -331,6 +401,7 @@ figure.fig figcaption {
   margin-top: 48px;
 }
 .prevnext a {
+  display: block;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -338,6 +409,7 @@ figure.fig figcaption {
   color: var(--text);
   text-decoration: none;
   transition: border-color .15s ease;
+  height: 100%;
 }
 .prevnext a:hover { border-color: var(--accent-2); text-decoration: none; }
 .prevnext .dir { color: var(--text-dim); font-size: 13px; display: block; margin-bottom: 4px; }
